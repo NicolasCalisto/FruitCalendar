@@ -5,6 +5,6 @@
                    https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
 
     <changeSet id="001" author="admin">
-        <sqlFile encoding="utf8" path="db/scripts/001-create-tables.sql"/>
+        <sqlFile encoding="utf8" path="db/scripts/001-create-fruit-table.sql"/>
     </changeSet>
 </databaseChangeLog>
